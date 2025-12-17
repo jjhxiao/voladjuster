@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<body style="padding: 20px; font-family: sans-serif;">
+  <h3>Volume Controller</h3>
+  
+  <label style="display:block; margin-bottom: 15px;">
+    Target Site (e.g. instagram.com or *.google.com):<br>
+    <input id="site" type="text" placeholder="*.example.com">
+  </label>
+
+  <label style="display:block;">
+    Volume Multiplier: <span id="value">1</span><br>
+    <input id="gain" type="range" min="0" max="3" step="0.05" style="width: 300px;">
+  </label>
+  
+  <button id="saveButton" style="margin-top: 20px; padding: 10px 15px;">
+    Save Volume
+  </button>
+  <span id="status" style="margin-left: 15px; color: green;"></span>
+
+  <script src="options.js"></script>
+</body>
+</html>
